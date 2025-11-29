@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, [Crush's Name]!</title>
+    <style>
+        /* CSS STYLES */
+        body {
+            font-family: 'Arial', sans-serif; /* Fallback font */
+            background-color: #fce4ec; /* Light Pink Background */
+            color: #4a148c; /* Dark Purple Text */
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 50px auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-family: 'Georgia', serif; /* Use a more elegant font */
+            color: #ff4081; /* Bright Pink */
+            font-size: 3em;
+            margin-bottom: 5px;
+            animation: fadeIn 2s; /* Simple animation */
+        }
+
+        h2 {
+            color: #d81b60;
+            margin-top: 30px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            padding: 5px 0;
+            font-size: 1.1em;
+        }
+
+        /* Animation Keyframe */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Happy Birthday, [Waseem]! 🎈</h1>
+        <p style="font-style: italic; font-size: 1.2em;">Wishing you a truly wonderful day.</p>
+
+        <hr style="border-color: #ff4081;">
+
+        <h2>A Little Note Just For You</h2>
+        <p>
+            I hope your special day is filled with everything that brings you joy. 
+            You deserve all the happiness in the world, today and always.
+        </p>
+
+        <h2>Why Today is Special</h2>
+        <p>I always appreciate your...</p>
+        <ul>
+            <li>✨ **Great Sense of Humor:** You always know how to make people smile.</li>
+            <li>💖 **Incredible Kindness:** The way you treat others is truly inspiring.</li>
+            <li>💡 **Unique Perspective:** Talking to you always makes things interesting.</li>
+        </ul>
+
+        <h2>Wishing You the Very Best!</h2>
+        <p>
+            Sending you the warmest birthday wishes. Enjoy every moment! 
+            Hope to celebrate that awesome day with you sometime soon.
+        </p>
+        
+        <p style="margin-top: 40px;">Best wishes,<br>From [Your Name]</p>
+    </div>
+
+</body>
+</html>
